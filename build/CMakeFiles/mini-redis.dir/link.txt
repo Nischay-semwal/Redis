@@ -1,0 +1,1 @@
+/usr/bin/c++ "CMakeFiles/mini-redis.dir/src/main.cpp.o" -o mini-redis 

@@ -1,0 +1,3 @@
+/home/nischay/mini-redis/build/CMakeFiles/mini-redis.dir
+/home/nischay/mini-redis/build/CMakeFiles/edit_cache.dir
+/home/nischay/mini-redis/build/CMakeFiles/rebuild_cache.dir
