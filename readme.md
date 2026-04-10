@@ -92,7 +92,7 @@ Expiry deadlines are stored as `std::chrono::steady_clock::time_point` values. O
 
 ```bash
 # Clone and build
-git clone https://github.com/yourusername/mini-redis
+git clone https://github.com/Nischay-semwal/Redis
 cd mini-redis
 mkdir build && cd build
 cmake ..
