@@ -12,7 +12,6 @@
 #include <sstream>  
 
 int main(){
-    //socket created
     int server_fd = socket(AF_INET , SOCK_STREAM , 0);
     
     if(server_fd == -1){
@@ -25,7 +24,6 @@ int main(){
 
     std::cout<<"socket created: " << server_fd<<"\n";
     
-    //bind
     sockaddr_in addr{};
     addr.sin_family = AF_INET;
     addr.sin_port = htons(6379);
@@ -38,7 +36,6 @@ int main(){
 
     std::cout<<"bound to port 6379\n";
 
-    //listen
     if(listen(server_fd , 5) == -1){
         std::cout<<"Listen failed\n";
         return 1;
@@ -85,7 +82,6 @@ int main(){
     log.close();
     std::cout<<"WAL replayed\n";
 
-    //accept
     while(true){
         int client_fd = accept(server_fd , nullptr ,nullptr);
         if(client_fd == -1){
@@ -94,7 +90,6 @@ int main(){
         }
         std::cout<<"client connected! fd:" <<client_fd<<"\n";
     
-        //recv
         while(true){  
             char buffer[1024] = {};
             int bytes = recv(client_fd , buffer , sizeof(buffer) , 0);
